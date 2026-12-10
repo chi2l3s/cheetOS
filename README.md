@@ -25,3 +25,6 @@
 | Где проект сейчас | [docs/STATUS.md](docs/STATUS.md) |
 | Текущие задачи | [docs/TASKS.md](docs/TASKS.md) |
 | Принятые решения | [docs/DECISIONS.md](docs/DECISIONS.md) |
+| Подготовка этапа 0 и блокировки | [docs/spec/stage-0.md](docs/spec/stage-0.md) |
+| Какие эталоны нужно снять | [docs/spec/references.md](docs/spec/references.md) |
+| План проверок этапа 1 до его начала | [docs/spec/stage-1-plan.md](docs/spec/stage-1-plan.md) |
