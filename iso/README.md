@@ -20,6 +20,8 @@
 ```bash
 git clone https://github.com/chi2l3s/cheetOS.git
 cd cheetOS
+sudo pacman-key --init
+sudo pacman-key --populate archlinux
 sudo pacman --config "$PWD/iso/profile/pacman.conf" -Syyu --needed archiso grub git
 ```
 
@@ -46,4 +48,6 @@ sudo bash scripts/build-iso.sh
 отключённым Secure Boot и последовательной консолью `ttyS0` на 115200 бод.
 Для этой проверки отключите сеть и виртуальный системный диск. В меню ожидается
 `cheetOS Live (UEFI)`, после загрузки — `Multi-User System` и консоль
-`cheetos-live`. Проверка на физическом ноутбуке описана в [плане](../docs/spec/stage-1-plan.md).
+`cheetos-live`. Для проверки пути загрузки с USB подключите этот же файл
+к ВМ как виртуальный USB-накопитель только для чтения.
+Проверка на физическом ноутбуке описана в [плане](../docs/spec/stage-1-plan.md).
