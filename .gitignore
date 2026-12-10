@@ -1,0 +1,14 @@
+reference/
+local-assets/
+*.iso
+*.img
+build/
+work/
+out/
+target/
+*.log
+.env
+*.pem
+*.key
+id_rsa*
+id_ed25519*
