@@ -1,2 +1,15 @@
 # Пакеты системы. Формат: имя-пакета  # зачем нужен
 # Правило: docs/rules/11-dependencies.md
+
+# Прямые пакеты Live-образа. Состав для pacman задан в iso/profile/packages.x86_64.
+amd-ucode             # Обновления микрокода для AMD при загрузке ядра.
+base                  # Базовое окружение Arch Linux, systemd и консольные утилиты.
+linux                 # Ядро Live-системы и драйверы устройств.
+linux-firmware-radeon # Прошивки для драйвера radeon, обнаруженного на обоих GPU ноутбука.
+mkinitcpio            # Создание initramfs при установке ядра в образ.
+mkinitcpio-archiso    # Поиск ISO и подключение корневой среды Live при загрузке.
+
+# Только сборочная Arch Linux ВМ.
+archiso               # mkarchiso и его зависимости для создания Live-образа.
+grub                  # grub-mkstandalone для загрузчика UEFI внутри ISO.
+git                   # Получение чистого checkout для сборки.
