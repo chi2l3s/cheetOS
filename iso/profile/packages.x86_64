@@ -1,11 +1,15 @@
+alsa-utils
 amd-ucode
 base
+brightnessctl
 greetd
+iwd
 kwin
 linux
 linux-firmware-radeon
 mkinitcpio
 mkinitcpio-archiso
+pipewire-alsa
 qt6-wayland
 qterminal
 swaybg

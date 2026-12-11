@@ -1,1 +1,2 @@
 enable greetd.service
+enable iwd.service
