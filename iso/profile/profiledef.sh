@@ -13,3 +13,7 @@ bootmodes=('uefi.grub')
 pacman_conf='pacman.conf'
 airootfs_image_type='squashfs'
 airootfs_image_tool_options=('-comp' 'zstd')
+file_permissions=(
+    ['/usr/lib/cheetos/start-live-session']='0:0:755'
+    ['/usr/lib/cheetos/live-desktop']='0:0:755'
+)

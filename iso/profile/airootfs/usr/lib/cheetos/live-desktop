@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+systemctl --user import-environment WAYLAND_DISPLAY DISPLAY XAUTHORITY
+systemctl --user start --no-block cheetos-live-terminal.service
+
+# Keep the session tied to the background, independently of terminal windows.
+color=$(</usr/share/cheetos/theme/live-background)
+exec /usr/bin/swaybg --color "$color"

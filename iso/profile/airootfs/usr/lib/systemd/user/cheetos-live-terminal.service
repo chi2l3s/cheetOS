@@ -1,0 +1,6 @@
+[Unit]
+Description=cheetOS Live diagnostic terminal
+
+[Service]
+Environment=QT_QPA_PLATFORM=wayland
+ExecStart=/usr/bin/qterminal
