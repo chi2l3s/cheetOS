@@ -1,20 +1,20 @@
 # Пакеты системы. Формат: имя-пакета  # зачем нужен
 # Правило: docs/rules/11-dependencies.md
 
-# Прямые пакеты Live-образа. Состав для pacman задан в iso/profile/packages.x86_64.
+# Прямые пакеты Live-образа. Этот список соответствует iso/profile/packages.x86_64.
+# Транзитивные пакеты и службы описаны в docs/spec/S1-03-live-audit.md.
 amd-ucode             # Обновления микрокода для AMD при загрузке ядра.
 base                  # Базовое окружение Arch Linux, systemd и консольные утилиты.
 greetd                # Запуск начальной Live-сессии через PAM и logind на VT1.
-kwin                  # Композитор DRM/Wayland, управление окнами и вводом.
+kwin                  # DRM/Wayland, управление окнами и вводом без Plasma Shell.
 linux                 # Ядро Live-системы и драйверы устройств.
 linux-firmware-radeon # Прошивки для драйвера radeon, обнаруженного на обоих GPU ноутбука.
-mkinitcpio            # Создание initramfs при установке ядра в образ.
+mkinitcpio            # Генератор initramfs, необходимый профилю archiso.
 mkinitcpio-archiso    # Поиск ISO и подключение корневой среды Live при загрузке.
 qt6-wayland           # Платформа Qt для нативных Wayland-окон.
-qterminal             # Один диагностический терминал для Wayland и XWayland.
 swaybg                # Однотонный фон на слое Wayland без Plasma Shell.
-ttf-dejavu            # Моноширинный шрифт и базовый набор знаков для терминала.
 xorg-xwayland         # Запуск X11-клиентов внутри Wayland-сессии.
+qterminal             # Диагностика в Live-образе. Один терминал проверяет Wayland и XWayland.
 
 # Только сборочная Arch Linux ВМ.
 archiso               # mkarchiso и его зависимости для создания Live-образа.
