@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+export XDG_SESSION_TYPE=wayland
+export XDG_CURRENT_DESKTOP=cheetOS
+
+exec /usr/bin/kwin_wayland --drm --xwayland --no-lockscreen --no-kactivities \
+    --exit-with-session=/usr/lib/cheetos/live-desktop

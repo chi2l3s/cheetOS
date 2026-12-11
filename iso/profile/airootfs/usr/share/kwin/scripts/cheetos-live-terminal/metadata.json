@@ -1,0 +1,10 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Id": "cheetos-live-terminal",
+        "Name": "Open diagnostic terminal",
+        "Name[ru]": "Открыть отладочный терминал",
+        "EnabledByDefault": true
+    },
+    "X-Plasma-API": "javascript"
+}

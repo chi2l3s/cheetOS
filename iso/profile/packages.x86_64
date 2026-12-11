@@ -1,6 +1,13 @@
 amd-ucode
 base
+greetd
+kwin
 linux
 linux-firmware-radeon
 mkinitcpio
 mkinitcpio-archiso
+qt6-wayland
+qterminal
+swaybg
+ttf-dejavu
+xorg-xwayland
