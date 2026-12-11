@@ -9,5 +9,4 @@ mkinitcpio-archiso
 qt6-wayland
 qterminal
 swaybg
-ttf-dejavu
 xorg-xwayland

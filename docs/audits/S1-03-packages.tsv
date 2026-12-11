@@ -1,0 +1,382 @@
+пакет	версия	роль	требуется пакетами	лицензия из pacman
+abseil-cpp	20260817.0-2	зависимость	protobuf	Apache-2.0
+acl	2.4.0-1	зависимость	coreutils, gettext, kio, libarchive, sed, shadow, systemd, tar, udisks2	LGPL-2.1-or-later AND GPL-2.0-or-later
+adwaita-fonts	51.0-2	зависимость	gsettings-desktop-schemas	OFL-1.1
+alsa-lib	1.2.16.1-1	зависимость	libcanberra, mpg123	LGPL-2.1-or-later
+alsa-topology-conf	1.2.5.1-4	зависимость	alsa-lib	BSD
+alsa-ucm-conf	1.2.16.1-1	зависимость	alsa-lib	BSD-3-Clause
+amd-ucode	20261124-1	прямой	-	LicenseRef-amd-ucode
+archlinux-keyring	20261204-1	зависимость	base	GPL-3.0-or-later
+at-spi2-core	2.62.2-1	зависимость	libqaccessibilityclient-qt6	LGPL-2.1-or-later
+attica	6.32.0-1	зависимость	knewstuff	LGPL-2.0-only, LGPL-3.0-only
+attr	2.6.0-1	зависимость	coreutils, gettext	LGPL-2.1-or-later AND GPL-2.0-or-later
+audit	4.2.2-1	зависимость	dbus, dbus-broker, pam, shadow, systemd	GPL-2.0-or-later, LGPL-2.0-or-later
+aurorae	6.8.4-1	зависимость	kwin	LGPL-2.0-or-later
+avahi	1:0.9rc5-2	зависимость	libcups	LGPL-2.1-or-later
+base	3-3	прямой	-	GPL
+bash	5.3.20-1	зависимость	at-spi2-core, audit, aurorae, avahi, base, bzip2, ca-certificates-utils, cairo, dconf, device-mapper, diffutils, e2fsprogs, fontconfig, gawk, gdbm, gettext, glib2, gnupg, gzip, icu, iptables, keyutils, krb5, libassuan, libcups, libgpg-error, libksba, libmakepkg-dropins, libmbim, libpcap, libpng, libpulse, libqmi, libtool, libxml2, libxslt, lm_sensors, mkinitcpio, mkinitcpio-archiso, npth, nspr, nss, pacman, spirv-tools, systemd, xdg-utils, xz	GPL-3.0-or-later
+binutils	2.47-4	зависимость	libmakepkg-dropins, mkinitcpio	GPL-2.0-or-later, GPL-3.0-or-later, LGPL-2.0-or-later, LGPL-3.0-or-later, GFDL-1.3, FSFAP
+breeze	6.8.4-1	зависимость	kwin	LGPL-2.0-or-later
+breeze-cursors	6.8.4-1	зависимость	breeze	LGPL-2.0-or-later
+breeze-icons	6.32.0-1	зависимость	breeze, kiconthemes	LGPL-3.0-or-later, LGPL-2.1-only
+brotli	1.2.1-1	зависимость	curl, freetype2, gnutls, libjxl, openssl, qt6-base	MIT
+bubblewrap	0.13.1-1	зависимость	glycin	LGPL-2.1-or-later
+bzip2	1.0.8-6	зависимость	base, file, freetype2, gnupg, karchive, libarchive, libelf, pcre2	BSD
+ca-certificates	20240618-1	зависимость	curl, qca-qt6	GPL-2.0-or-later
+ca-certificates-mozilla	3.135-1	зависимость	ca-certificates	MPL-2.0
+ca-certificates-utils	20240618-1	зависимость	ca-certificates-mozilla	GPL-2.0-or-later
+cairo	1.18.6-1	зависимость	glycin, librsvg, pango, swaybg	LGPL-2.1-only OR MPL-1.1
+coreutils	9.12-3	зависимость	base, ca-certificates-utils, gzip, libmakepkg-dropins, linux, mkinitcpio, p11-kit, pacman, util-linux	GPL-3.0-or-later, GFDL-1.3-or-later
+cryptsetup	2.8.9-1	зависимость	libblockdev-crypto, systemd, volume_key	GPL-2.0-or-later
+curl	8.23.0-2	зависимость	gettext, libelf, libproxy, libtatsu, pacman, tpm2-tss	curl
+dav1d	1.5.5-1	зависимость	librsvg	BSD-2-Clause
+dbus	1.16.6-1	зависимость	at-spi2-core, avahi, dbus-broker-units, libdecor, libnvme, libpcap, libpipewire, libpulse, pipewire, qt6-base, systemd, udisks2	AFL-2.1 OR GPL-2.0-or-later
+dbus-broker	37-3	зависимость	dbus-broker-units	Apache-2.0
+dbus-broker-units	37-3	зависимость	dbus-units	Apache-2.0
+dbus-units	37-3	зависимость	systemd	CC0-1.0
+dconf	51.0-1	зависимость	gsettings-desktop-schemas, gsettings-system-schemas	LGPL-2.1-or-later
+default-cursors	3-1	зависимость	wayland	CC0-1.0
+device-mapper	2.03.44-1	зависимость	cryptsetup, libblockdev-crypto, mkinitcpio-archiso, parted	GPL-2.0-only, LGPL-2.1-only
+diffutils	3.12-2	зависимость	mkinitcpio	GPL-3.0-or-later
+double-conversion	3.4.0-1	зависимость	qt6-base	BSD-3-Clause
+duktape	2.7.0-7	зависимость	libproxy, polkit	MIT
+e2fsprogs	1.47.4-1	зависимость	krb5, libblockdev-fs	GPL, LGPL, MIT
+expat	2.11.0-1	зависимость	avahi, dbus, dbus-broker, fontconfig, mesa, polkit, wayland	MIT
+file	5.48-1	зависимость	base, util-linux, xdg-utils	BSD-2-Clause-Darwin
+filesystem	2025.10.12-1	зависимость	base, glibc, mkinitcpio	0BSD
+findutils	4.11.0-1	зависимость	base, ca-certificates-utils, libmakepkg-dropins, mkinitcpio	GPL-3.0-or-later
+flac	1.5.0-1	зависимость	libsndfile	BSD-3-Clause, GPL-2.0-or-later
+fontconfig	2:2.18.4-1	зависимость	cairo, glycin, librsvg, libxft, pango, qt6-base	HPND AND Unicode-DFS-2016
+frameworkintegration	6.32.0-1	зависимость	breeze	LGPL-2.0-only, LGPL-3.0-only
+freetype2	2.15.0-1	зависимость	cairo, fontconfig, harfbuzz, librsvg, libxfont2, libxft, pango, qt6-base	FTL OR GPL-2.0-or-later
+fribidi	1.0.18-1	зависимость	pango	LGPL-2.1-or-later
+gawk	5.4.1-1	зависимость	base, libmakepkg-dropins, mkinitcpio, pacman	GPL-3.0-or-later
+gcc-libs	16.2.1+r23+gd564253eb6c8-1	зависимость	base, double-conversion, flac, libb2, libnl, libproxy	GPL-3.0-or-later WITH GCC-exception-3.1, GFDL-1.3-or-later
+gdbm	1.26-2	зависимость	avahi, libsasl	GPL-3.0-or-later
+gdk-pixbuf2	2.44.8-1	зависимость	librsvg, swaybg	LGPL-2.0-or-later
+gettext	1.0-2	зависимость	base, pacman	GFDL-1.2-only, GPL-2.0-only, GPL-2.0-or-later, LGPL-2.0-only
+giflib	6.1.3-2	зависимость	libjxl	MIT
+glib2	2.90.2-1	зависимость	at-spi2-core, avahi, cairo, dconf, gdk-pixbuf2, glycin, harfbuzz, iio-sensor-proxy, json-glib, kwallet, libblockdev, libblockdev-crypto, libblockdev-fs, libblockdev-loop, libblockdev-mdraid, libblockdev-nvme, libblockdev-part, libblockdev-smart, libblockdev-swap, libgudev, libmbim, libpipewire, libproxy, libpulse, libqmi, libqrtr-glib, librsvg, libsecret, libssc, libwacom, libwireplumber, pango, pinentry, polkit, polkit-qt6, qt6-base, shared-mime-info, udisks2, upower, volume_key, wireplumber	LGPL-2.1-or-later
+glibc	2.44+r95+ga19add984c22-1	зависимость	abseil-cpp, acl, alsa-lib, at-spi2-core, attica, attr, audit, aurorae, avahi, base, bash, binutils, breeze, breeze-icons, brotli, bubblewrap, bzip2, cairo, coreutils, cryptsetup, dav1d, dbus, dbus-broker, dconf, device-mapper, diffutils, double-conversion, duktape, expat, file, findutils, flac, fontconfig, frameworkintegration, freetype2, fribidi, gawk, gcc-libs, gdbm, gdk-pixbuf2, gettext, giflib, glib2, glycin, gmp, gnupg, gnutls, gperftools, gpgme, gpgmepp, graphite, greetd, greetd-agreety, grep, gtest, gumbo-parser, gzip, harfbuzz, highway, icu, iio-sensor-proxy, iproute2, iptables, jansson, jbigkit, json-c, json-glib, karchive, kauth, kbd, kbookmarks, kcmutils, kcodecs, kcolorscheme, kcompletion, kconfig, kconfigwidgets, kcoreaddons, kcrash, kdbusaddons, kdeclarative, kdecoration, keyutils, kglobalaccel, kglobalacceld, kguiaddons, kholidays, ki18n, kiconthemes, kidletime, kio, kirigami, kitemmodels, kitemviews, kjobwidgets, kmod, knewstuff, knighttime, knotifications, kpackage, kquickcharts, krb5, krunner, kscreenlocker, kservice, ksvg, kwallet, kwayland, kwidgetsaddons, kwin, kwindowsystem, kxmlgui, lame, layer-shell-qt, lcms2, leancrypto, libarchive, libasan, libassuan, libasyncns, libatasmart, libatomic, libb2, libblockdev, libblockdev-crypto, libblockdev-fs, libblockdev-loop, libblockdev-mdraid, libblockdev-nvme, libblockdev-part, libblockdev-smart, libblockdev-swap, libbpf, libbytesize, libcap, libcap-ng, libcups, libdaemon, libdatrie, libdeflate, libdisplay-info, libdrm, libedit, libei, libelf, libepoxy, libevdev, libevent, libffi, libfontenc, libgcc, libgcrypt, libgfortran, libgomp, libgpg-error, libgudev, libhwasan, libice, libimobiledevice, libimobiledevice-glue, libinput, libjpeg-turbo, libjxl, libksba, libkscreen, libldap, liblsan, libmbim, libmnl, libnetfilter_conntrack, libnfnetlink, libnftnl, libnghttp2, libnghttp3, libngtcp2, libnl, libnsl, libnvme, libobjc, libogg, libp11-kit, libpcap, libpciaccess, libpipewire, libplasma, libplist, libproxy, libpulse, libqaccessibilityclient-qt6, libqmi, libqrtr-glib, libquadmath, librsvg, libsasl, libseccomp, libsecret, libsm, libsndfile, libssc, libssh2, libstdc++, libtasn1, libtatsu, libthai, libtiff, libtirpc, libtool, libtsan, libubsan, libunistring, libunwind, libusb, libusbmuxd, libverto, libvorbis, libwacom, libwebp, libwireplumber, libx11, libxau, libxcb, libxcrypt, libxcvt, libxdmcp, libxext, libxfixes, libxfont2, libxft, libxi, libxkbcommon, libxkbcommon-x11, libxkbfile, libxml2, libxrandr, libxrender, libxshmfence, libxslt, libxtst, libxxf86vm, litehtml, llvm-libs, lm_sensors, lmdb, lz4, lzo, md4c, mdadm, mesa, milou, mkinitcpio-busybox, mpfr, mpg123, mtdev, ncurses, nettle, nftables, npth, nspr, nss, openssl, opus, p11-kit, pacman, pam, pango, parted, pciutils, pcre2, pinentry, pipewire, pixman, plasma-activities, polkit, polkit-qt6, popt, procps-ng, protobuf, qca-qt6, qt6-5compat, qt6-base, qt6-declarative, qt6-positioning, qt6-shadertools, qt6-svg, qt6-tools, qt6-wayland, readline, sed, shadow, shared-mime-info, solid, spirv-tools, sqlite, syndication, systemd, systemd-libs, tar, tdb, tpm2-tss, tslib, udisks2, upower, util-linux, util-linux-libs, volume_key, vulkan-icd-loader, wayland, wireplumber, xcb-util, xcb-util-cursor, xcb-util-image, xcb-util-keysyms, xcb-util-renderutil, xcb-util-wm, xorg-setxkbmap, xorg-xkbcomp, xorg-xprop, xorg-xwayland, xz, zlib, zstd	GPL-2.0-or-later, LGPL-2.1-or-later
+glycin	2.2.6-2	зависимость	gdk-pixbuf2	MPL-2.0 OR LGPL-2.1-or-later
+gmp	6.3.0-3	зависимость	coreutils, gnutls, libbytesize, mpfr, nettle, nftables	GPL-2.0-or-later, LGPL-3.0-or-later
+gnulib-l10n	20241231-1	зависимость	gettext	LGPL-2.0-or-later
+gnupg	2.4.9-4	зависимость	gpgme, pacman	BSD-2-Clause, BSD-3-Clause, BSD-4-Clause, CC0-1.0, GPL-2.0-or-later, GPL-3.0-or-later, LGPL-2.1-or-later, LGPL-3.0-or-later OR GPL-2.0-or-later, MIT, Unicode-TOU
+gnutls	3.8.14-1	зависимость	gnupg, libcups, libngtcp2	GPL-3.0-or-later AND LGPL-2.1-or-later
+gperftools	2.19.3-1	зависимость	libjxl	BSD-3-Clause
+gpgme	2.3.1-1	зависимость	gpgmepp, pacman, volume_key	GPL-2.0-or-later, LGPL-2.0-or-later, LGPL-2.1-or-later, MIT
+gpgmepp	2.2.0-1	зависимость	kwallet	LGPL-2.0-or-later
+graphite	1:1.3.15-1	зависимость	harfbuzz	LGPL-2.1-or-later OR MPL-2.0 OR GPL-2.0-or-later
+greetd	0.10.3-2	прямой	greetd-agreety	GPL-3.0-only
+greetd-agreety	0.10.3-2	зависимость	greetd	GPL-3.0-only
+grep	3.12-2	зависимость	base, libmakepkg-dropins, mkinitcpio, pacman	GPL3
+gsettings-desktop-schemas	51.0-1	зависимость	at-spi2-core	LGPL-2.1-or-later
+gsettings-system-schemas	51.0-1	зависимость	gsettings-desktop-schemas	LGPL-2.1-or-later
+gtest	1.18.0-1	зависимость	abseil-cpp, highway	BSD-3-Clause
+gumbo-parser	0.14.1-1	зависимость	litehtml	Apache-2.0
+gzip	1.15-1	зависимость	base, kbd, mkinitcpio	GPL-3.0-or-later
+harfbuzz	15.2.0-1	зависимость	librsvg, pango, qt6-base	MIT
+hicolor-icon-theme	0.18-1	зависимость	qterminal	GPL-2.0-or-later
+highway	1.4.0-1	зависимость	libjxl	Apache-2.0 OR BSD-3-Clause
+hwdata	0.412-1	зависимость	pciutils, systemd	GPL-2.0-or-later
+iana-etc	20260617-1	зависимость	filesystem	custom:none
+icu	78.3-1	зависимость	libxml2, qt6-5compat, qt6-base	LicenseRef-Unicode-3.0, BSD-2-Clause, BSD-3-Clause, NAIST-2003
+iio-sensor-proxy	3.9-1	зависимость	kwin	GPL-3.0-only
+iproute2	7.3.0-1	зависимость	base	GPL-2.0-or-later
+iptables	1:1.8.13-1	зависимость	iproute2	GPL-2.0-only
+iputils	20250605-1	зависимость	base	BSD-3-Clause, GPL-2.0-or-later
+iso-codes	4.20.1-1	зависимость	ki18n	LGPL-2.1-only
+jansson	2.15.1-1	зависимость	binutils, nftables	MIT
+jbigkit	2.2-1	зависимость	libtiff	GPL-2.0-or-later
+json-c	0.19-1	зависимость	cryptsetup, gettext, libelf, libnvme, tpm2-tss	MIT
+json-glib	1.10.8-1	зависимость	libblockdev-smart	LGPL-2.1-or-later
+karchive	6.32.0-1	зависимость	kiconthemes, kio, knewstuff, kpackage, ksvg	LGPL-2.0-only, LGPL-3.0-only
+kauth	6.32.0-1	зависимость	kwin	LGPL-2.0-only, LGPL-3.0-only
+kbd	2.10.0-1	зависимость	systemd	GPL-2.0-or-later
+kbookmarks	6.32.0-1	зависимость	kio	LGPL-2.0-only, LGPL-3.0-only
+kcmutils	6.32.0-1	зависимость	aurorae, breeze, knewstuff, kscreenlocker, kwin	LGPL-2.0-only, LGPL-3.0-only
+kcodecs	6.32.0-1	зависимость	kcompletion, kconfigwidgets, syndication	LGPL-2.0-only, LGPL-3.0-only
+kcolorscheme	6.32.0-1	зависимость	aurorae, breeze, frameworkintegration, kconfigwidgets, kiconthemes, kio, ksvg, kwallet, kwin, libplasma	LGPL-2.0-only, LGPL-3.0-only
+kcompletion	6.32.0-1	зависимость	kio	LGPL-2.0-only, LGPL-3.0-only
+kconfig	6.32.0-1	зависимость	aurorae, breeze, frameworkintegration, kbookmarks, kcmutils, kcolorscheme, kcompletion, kconfigwidgets, kdeclarative, kglobalacceld, kiconthemes, kio, knewstuff, knighttime, knotifications, krunner, kscreenlocker, kservice, ksvg, kwallet, kwin, kxmlgui, libplasma, milou, plasma-activities	LGPL-2.0-only, LGPL-3.0-only
+kconfigwidgets	6.32.0-1	зависимость	kcmutils, kxmlgui	LGPL-2.0-only, LGPL-3.0-only
+kcoreaddons	6.32.0-1	зависимость	aurorae, breeze, kauth, kbookmarks, kcmutils, kconfigwidgets, kcrash, kglobalacceld, kio, kjobwidgets, knewstuff, knighttime, kpackage, krunner, kscreenlocker, kservice, ksvg, kwallet, kwin, kxmlgui, libplasma, milou, plasma-activities	LGPL-2.0-only, LGPL-3.0-only
+kcrash	6.32.0-1	зависимость	kio, kscreenlocker, kwallet, kwin	LGPL-2.0-only, LGPL-3.0-only
+kdbusaddons	6.32.0-1	зависимость	kio, knighttime, kwallet, kwin	LGPL-2.0-only, LGPL-3.0-only
+kdeclarative	6.32.0-1	зависимость	kscreenlocker, kwin	LGPL-2.0-only, LGPL-3.0-only
+kdecoration	6.8.4-1	зависимость	aurorae, breeze, kwin	LGPL-2.0-or-later
+keyutils	1.6.3-4	зависимость	krb5, libblockdev-crypto, libnvme	GPL-2.0-or-later, LGPL-2.1-or-later
+kglobalaccel	6.32.0-1	зависимость	kdeclarative, kglobalacceld, kscreenlocker, kwin, kxmlgui, libplasma	LGPL-2.0-only, LGPL-3.0-only
+kglobalacceld	6.8.4-1	зависимость	kwin	LGPL-2.0-or-later
+kguiaddons	6.32.0-1	зависимость	breeze, kcmutils, kcolorscheme, kdeclarative, kio, ksvg, kwin, kxmlgui, libplasma	LGPL-2.0-only, LGPL-3.0-only
+kholidays	1:6.32.0-1	зависимость	knighttime	LGPL-2.0-only, LGPL-3.0-only
+ki18n	6.32.0-1	зависимость	aurorae, breeze, frameworkintegration, kcmutils, kcolorscheme, kconfigwidgets, kdeclarative, kdecoration, kiconthemes, kio, knewstuff, kpackage, krunner, kscreenlocker, kservice, kwallet, kwin, kxmlgui, libplasma	LGPL-2.0-only, LGPL-3.0-only
+kiconthemes	6.32.0-1	зависимость	breeze, frameworkintegration, kio, kxmlgui, libplasma	LGPL-2.0-only, LGPL-3.0-only
+kidletime	6.32.0-1	зависимость	kscreenlocker, kwin	LGPL-2.0-only, LGPL-3.0-only
+kio	6.32.0-1	зависимость	kcmutils, kglobalacceld, kscreenlocker, libplasma	LGPL-2.0-only, LGPL-3.0-only
+kirigami	6.32.0-1	зависимость	aurorae, breeze, kcmutils, knewstuff, kquickcharts, kscreenlocker, kwin, libplasma, milou	LGPL-2.0-only, LGPL-3.0-only
+kitemmodels	6.32.0-1	зависимость	krunner, kwin	LGPL-2.0-only, LGPL-3.0-only
+kitemviews	6.32.0-1	зависимость	kcmutils, kio, kxmlgui	LGPL-2.0-only, LGPL-3.0-only
+kjobwidgets	6.32.0-1	зависимость	kglobalacceld, kio	LGPL-2.0-only, LGPL-3.0-only
+kmod	34.4-1	зависимость	libblockdev, linux, mkinitcpio, pciutils, systemd	LGPL-2.1-or-later, GPL-2.0-or-later
+knewstuff	6.32.0-1	зависимость	aurorae, frameworkintegration, kwin	LGPL-2.0-only, LGPL-3.0-only
+knighttime	6.8.4-1	зависимость	kwin	LGPL-2.0-or-later
+knotifications	6.32.0-1	зависимость	frameworkintegration, kjobwidgets, kscreenlocker, kwallet, kwin, libplasma	LGPL-2.0-only, LGPL-3.0-only
+kpackage	6.32.0-1	зависимость	aurorae, knewstuff, kscreenlocker, kwin, libplasma	LGPL-2.0-only, LGPL-3.0-only
+kquickcharts	6.32.0-1	зависимость	kwin	LGPL-2.0-only, LGPL-3.0-only
+krb5	1.22.2-2	зависимость	audit, curl, libtirpc, qt6-base	custom
+krunner	6.32.0-1	зависимость	kwin, milou	LGPL-2.0-only, LGPL-3.0-only
+kscreenlocker	6.8.4-1	зависимость	kwin	LGPL-2.0-or-later
+kservice	6.32.0-1	зависимость	kcmutils, kglobalacceld, kio, kwin	LGPL-2.0-only, LGPL-3.0-only
+ksvg	6.32.0-1	зависимость	aurorae, kscreenlocker, kwin, libplasma, milou	LGPL-2.0-only, LGPL-3.0-only
+kwallet	6.32.0-1	зависимость	kio	LGPL-2.0-only, LGPL-3.0-only
+kwayland	6.8.4-1	зависимость	kwin	LGPL-2.0-or-later
+kwidgetsaddons	6.32.0-1	зависимость	breeze, frameworkintegration, kbookmarks, kcmutils, kcompletion, kconfigwidgets, kdeclarative, kiconthemes, kio, kjobwidgets, knewstuff, kwallet, kwin, kxmlgui, libplasma	LGPL-2.0-only, LGPL-3.0-only
+kwin	6.8.4-1	прямой	-	LGPL-2.0-or-later
+kwindowsystem	6.32.0-1	зависимость	breeze, kauth, kio, krunner, kscreenlocker, kwallet, kwin, libplasma	LGPL-2.0-only, LGPL-3.0-only
+kxmlgui	6.32.0-1	зависимость	kcmutils, kscreenlocker, kwin	LGPL-2.0-only, LGPL-3.0-only
+lame	4.0-1	зависимость	libsndfile	LGPL-2.0-only
+layer-shell-qt	6.8.4-1	зависимость	kscreenlocker, qterminal	GPL-2.0-or-later, LGPL-2.0-or-later
+lcms2	2.20-1	зависимость	glycin, kwin	MIT
+leancrypto	1.9.1-1	зависимость	gnutls	GPL-2.0-or-later, LicenseRef-BSDvariant, LicenseRef-leancrypto
+libarchive	3.8.11-2	зависимость	mkinitcpio, pacman	BSD-2-Clause, BSD-4-Clause-UC, Apache-2.0 OR CC0-1.0 OR OpenSSL
+libasan	16.2.1+r23+gd564253eb6c8-1	зависимость	gcc-libs	GPL-3.0-or-later WITH GCC-exception-3.1, GFDL-1.3-or-later
+libassuan	3.0.0-1	зависимость	gnupg, gpgme, pinentry	FSFULLR, GPL-2.0-or-later, LGPL-2.1-or-later
+libasyncns	1:0.8+r3+g68cd5af-3	зависимость	libpulse	LGPL
+libatasmart	0.19-8	зависимость	libblockdev-smart	LGPL-2.1-or-later
+libatomic	16.2.1+r23+gd564253eb6c8-1	зависимость	gcc-libs	GPL-3.0-or-later WITH GCC-exception-3.1, GFDL-1.3-or-later
+libb2	0.98.1-3	зависимость	qt6-base	CC0-1.0
+libblockdev	3.6.0-1	зависимость	libblockdev-crypto, libblockdev-fs, libblockdev-loop, libblockdev-mdraid, libblockdev-nvme, libblockdev-part, libblockdev-smart, libblockdev-swap, udisks2	LGPL-2.1-or-later
+libblockdev-crypto	3.6.0-1	зависимость	udisks2	LGPL-2.1-or-later
+libblockdev-fs	3.6.0-1	зависимость	udisks2	LGPL-2.1-or-later
+libblockdev-loop	3.6.0-1	зависимость	udisks2	LGPL-2.1-or-later
+libblockdev-mdraid	3.6.0-1	зависимость	udisks2	LGPL-2.1-or-later
+libblockdev-nvme	3.6.0-1	зависимость	udisks2	LGPL-2.1-or-later
+libblockdev-part	3.6.0-1	зависимость	udisks2	LGPL-2.1-or-later
+libblockdev-smart	3.6.0-1	зависимость	udisks2	LGPL-2.1-or-later
+libblockdev-swap	3.6.0-1	зависимость	udisks2	LGPL-2.1-or-later
+libbpf	1.8.0-1	зависимость	iproute2	LGPL-2.1-only OR BSD-2-Clause
+libbytesize	2.12-3	зависимость	libblockdev-fs, libblockdev-mdraid	LGPL-2.1-or-later
+libcanberra	1:0.30+r2+gc0620e4-6	зависимость	knotifications, kwin, qterminal	LGPL-2.1-or-later
+libcap	2.78-1	зависимость	avahi, bubblewrap, coreutils, iproute2, iputils	BSD-3-Clause OR GPL-2.0-only
+libcap-ng	1.0-1	зависимость	audit, dbus, dbus-broker, util-linux	GPL-2.0-or-later, LGPL-2.1-or-later
+libcups	2:2.4.21-1	зависимость	qt6-base	Apache-2.0 WITH LLVM-exception AND BSD-3-Clause AND Zlib AND BSD-2-Clause
+libdaemon	0.14-6	зависимость	avahi	LGPL
+libdatrie	0.2.14-1	зависимость	libthai	LGPL-2.1-or-later
+libdecor	0.2.5-1	зависимость	xorg-xwayland	MIT
+libdeflate	1.26-1	зависимость	libtiff	MIT
+libdisplay-info	0.3.0-1	зависимость	kwin	MIT
+libdrm	2.4.134-1	зависимость	kwin, mesa, qt6-base, xorg-xwayland	MIT
+libedit	20260512_3.1-1	зависимость	llvm-libs	BSD-3-Clause
+libei	1.6.0-2	зависимость	kwin, xorg-xwayland	MIT
+libelf	0.197-1	зависимость	binutils, iproute2, libbpf, mesa, systemd	GPL-2.0-or-later OR LGPL-3.0-or-later
+libepoxy	1.5.10-3	зависимость	kwin, xorg-xwayland	MIT
+libevdev	1.14.0-1	зависимость	kwin, libei, libinput, libwacom	MIT
+libevent	2.1.13-3	зависимость	libverto	BSD-3-Clause-Modification
+libffi	3.8.3-1	зависимость	glib2, libp11-kit, llvm-libs, wayland	MIT
+libfontenc	1.1.10-1	зависимость	libxfont2	MIT
+libgcc	16.2.1+r23+gd564253eb6c8-1	зависимость	abseil-cpp, at-spi2-core, binutils, bubblewrap, dbus-broker, dconf, device-mapper, gcc-libs, gettext, glycin, gmp, gnutls, gperftools, gpgmepp, graphite, greetd, greetd-agreety, gtest, highway, icu, iio-sensor-proxy, kcoreaddons, kcrash, knewstuff, kwallet, kwin, libasan, libblockdev-crypto, libblockdev-fs, libblockdev-loop, libblockdev-mdraid, libblockdev-swap, libei, libgfortran, libgudev, libhwasan, libinput, libjxl, libkscreen, liblsan, libmbim, libnvme, libobjc, libpipewire, libplist, libqmi, libqrtr-glib, libquadmath, librsvg, libssc, libstdc++, libtsan, libubsan, libusbmuxd, libwacom, libwireplumber, litehtml, llvm-libs, mesa, ncurses, nss, pipewire, polkit, polkit-qt6, protobuf, qca-qt6, qt6-base, qt6-declarative, qt6-positioning, qt6-shadertools, qt6-tools, shared-mime-info, syndication, systemd, systemd-libs, udisks2, upower, util-linux, wireplumber, zstd	GPL-3.0-or-later WITH GCC-exception-3.1, GFDL-1.3-or-later
+libgcrypt	1.12.5-1	зависимость	gnupg, kwallet, libsecret, systemd, systemd-libs	BSD-3-Clause, BSD-3-Clause OR GPL-2.0-only, GPL-2.0-or-later, LGPL-2.0-or-later, LGPL-2.1-or-later, X11, LicenseRef-scancode-public-domain, LicenseRef-OCB1
+libgfortran	16.2.1+r23+gd564253eb6c8-1	зависимость	gcc-libs	GPL-3.0-or-later WITH GCC-exception-3.1, GFDL-1.3-or-later
+libglvnd	1.7.0-3	зависимость	libepoxy, mesa, qt6-base, qt6-wayland, xorg-xwayland	custom:BSD-like
+libgomp	16.2.1+r23+gd564253eb6c8-1	зависимость	gcc-libs, gettext, kirigami	GPL-3.0-or-later WITH GCC-exception-3.1, GFDL-1.3-or-later
+libgpg-error	1.62-1	зависимость	gnupg, gpgme, gpgmepp, libassuan, libgcrypt, libksba	LGPL-2.1-or-later, BSD-3-Clause OR LGPL-2.1-or-later, FSFULLR, GPL-2.0-or-later
+libgudev	238-4	зависимость	iio-sensor-proxy, libqmi, libwacom, udisks2, upower	LGPL-2.1-or-later
+libhwasan	16.2.1+r23+gd564253eb6c8-1	зависимость	gcc-libs	GPL-3.0-or-later WITH GCC-exception-3.1, GFDL-1.3-or-later
+libice	1.1.2-1	зависимость	libsm, qt6-base	MIT-open-group
+libidn2	2.3.8-1	зависимость	curl, gnutls, iputils, libpsl, systemd	GPL2, LGPL3
+libimobiledevice	1.4.0-3	зависимость	solid, upower	LGPL-2.1-or-later
+libimobiledevice-glue	1.3.2-1	зависимость	libimobiledevice, libusbmuxd	LGPL-2.1-or-later
+libinput	1.32.0-2	зависимость	kwin, qt6-base	MIT
+libjpeg-turbo	3.2.1-1	зависимость	lcms2, libjxl, libtiff, qt6-base	BSD-3-Clause, IJG
+libjxl	0.13.0-1	зависимость	glycin	BSD-3-Clause
+libksba	1.8.1-1	зависимость	gnupg	GPL-2.0-only, GPL-3.0-only, LGPL-3.0-only
+libkscreen	6.8.4-1	зависимость	kscreenlocker	LGPL-2.0-or-later
+libldap	2.7.2-3	зависимость	gnupg, krb5	OLDAP-2.8
+liblsan	16.2.1+r23+gd564253eb6c8-1	зависимость	gcc-libs	GPL-3.0-or-later WITH GCC-exception-3.1, GFDL-1.3-or-later
+libmakepkg-dropins	20-2	зависимость	pacman	GPL-2.0-or-later
+libmbim	1.34.0-2	зависимость	libqmi	GPL-2.0-or-later
+libmnl	1.0.5-2	зависимость	iptables, libnetfilter_conntrack, libnftnl, nftables	LGPL2.1
+libnetfilter_conntrack	1.1.1-1	зависимость	iptables	GPL-2.0-or-later
+libnfnetlink	1.0.2-2	зависимость	iptables, libnetfilter_conntrack	GPL
+libnftnl	1.3.2-1	зависимость	iptables, nftables	GPL-2.0-or-later
+libnghttp2	1.71.0-1	зависимость	curl	MIT
+libnghttp3	1.19.0-1	зависимость	curl	MIT
+libngtcp2	1.26.0-2	зависимость	curl	MIT
+libnl	3.12.0-1	зависимость	libpcap	LGPL-2.1-only
+libnsl	2.0.1-2	зависимость	pam	LGPL-2.1-only
+libnvme	1.16.2-3	зависимость	libblockdev-nvme	LGPL-2.1-only
+libobjc	16.2.1+r23+gd564253eb6c8-1	зависимость	gcc-libs	GPL-3.0-or-later WITH GCC-exception-3.1, GFDL-1.3-or-later
+libogg	1.3.6-1	зависимость	flac, libsndfile, libvorbis	BSD
+libp11-kit	0.26.6-1	зависимость	gnutls, p11-kit	BSD-3-Clause
+libpcap	1.11.1-1	зависимость	iptables	BSD-3-Clause
+libpciaccess	0.19-1	зависимость	libdrm	LicenseRef-libpciaccess
+libpipewire	1:1.6.12-1	зависимость	kwin, libwireplumber, pipewire, wireplumber	MIT
+libplasma	6.8.4-1	зависимость	kscreenlocker, kwin, milou	LGPL-2.0-or-later
+libplist	2.7.0-3	зависимость	libimobiledevice, libimobiledevice-glue, libtatsu, libusbmuxd, solid, upower	LGPL-2.1-or-later
+libpng	1.6.59-1	зависимость	cairo, freetype2, harfbuzz, libjxl, qt6-base	libpng-2.0
+libproxy	0.5.12-1	зависимость	qt6-base	LGPL-2.1-or-later
+libpsl	0.21.5-2	зависимость	curl	MIT
+libpulse	17.0+r134+g77d25a1e6-2	зависимость	libcanberra	LGPL-2.1-or-later
+libqaccessibilityclient-qt6	0.6.0-4	зависимость	kwin	LGPL2.1
+libqmi	1.38.0-2	зависимость	libssc	GPL-2.0-or-later
+libqrtr-glib	1.4.0-2	зависимость	libqmi, libssc	GPL-2.0-or-later
+libquadmath	16.2.1+r23+gd564253eb6c8-1	зависимость	gcc-libs	GPL-3.0-or-later WITH GCC-exception-3.1, GFDL-1.3-or-later
+librsvg	2:2.63.4-1	зависимость	glycin	LGPL-2.1-or-later
+libsasl	2.1.28-6	зависимость	libldap	BSD-3-Clause-Attribution
+libseccomp	2.6.2-1	зависимость	file, glycin, systemd	LGPL-2.1-only
+libsecret	0.21.8.2-1	зависимость	kwallet, pinentry	LGPL-2.1-or-later
+libsm	1.2.6-1	зависимость	qt6-base	MIT, MIT-open-group
+libsndfile	1.2.2-4	зависимость	libpulse	LGPL-2.1-or-later
+libssc	0.4.4-1	зависимость	iio-sensor-proxy	GPL-3.0-or-later
+libssh2	1.11.1-8	зависимость	curl	BSD-3-Clause
+libstdc++	16.2.1+r23+gd564253eb6c8-1	зависимость	abseil-cpp, attica, aurorae, binutils, breeze, frameworkintegration, gcc-libs, gettext, gmp, gnutls, gperftools, gpgmepp, graphite, gtest, highway, icu, karchive, kauth, kbookmarks, kcmutils, kcodecs, kcolorscheme, kcompletion, kconfig, kconfigwidgets, kcoreaddons, kcrash, kdbusaddons, kdeclarative, kdecoration, kglobalaccel, kglobalacceld, kguiaddons, kholidays, ki18n, kiconthemes, kidletime, kio, kirigami, kitemmodels, kitemviews, kjobwidgets, knewstuff, knighttime, knotifications, kpackage, kquickcharts, krunner, kscreenlocker, kservice, ksvg, kwallet, kwayland, kwidgetsaddons, kwin, kwindowsystem, kxmlgui, layer-shell-qt, libasan, libhwasan, libjxl, libkscreen, liblsan, libplasma, libplist, libqaccessibilityclient-qt6, libtiff, libtsan, libubsan, litehtml, llvm-libs, mesa, milou, ncurses, nss, plasma-activities, polkit-qt6, protobuf, qca-qt6, qt6-5compat, qt6-base, qt6-declarative, qt6-positioning, qt6-shadertools, qt6-svg, qt6-tools, qt6-wayland, shared-mime-info, solid, spirv-tools, syndication, zstd	GPL-3.0-or-later WITH GCC-exception-3.1, GFDL-1.3-or-later
+libsysprof-capture	51.0-1	зависимость	glib2, pango	BSD-2-Clause-Patent
+libtasn1	4.21.0-1	зависимость	gnutls, libp11-kit, p11-kit	GPL-3.0-or-later, LGPL-2.1-or-later, GFDL-1.3-or-later
+libtatsu	1.0.5-1	зависимость	libimobiledevice	LGPL-2.1-or-later
+libthai	0.1.30-1	зависимость	pango	LGPL-2.1-or-later
+libtiff	4.7.2-2	зависимость	lcms2	libtiff
+libtirpc	1.3.8-1	зависимость	libnsl, pam, xorg-xwayland	SISSL, BSD-3-Clause
+libtool	2.6.2-5	зависимость	libcanberra	LGPL-2.0-or-later WITH Libtool-exception
+libtsan	16.2.1+r23+gd564253eb6c8-1	зависимость	gcc-libs	GPL-3.0-or-later WITH GCC-exception-3.1, GFDL-1.3-or-later
+libubsan	16.2.1+r23+gd564253eb6c8-1	зависимость	gcc-libs	GPL-3.0-or-later WITH GCC-exception-3.1, GFDL-1.3-or-later
+libunistring	1.5-1	зависимость	gettext, gnutls, libidn2, libpsl	GPL-2.0-or-later, LGPL-3.0-or-later
+libunwind	1.8.3-1	зависимость	gperftools	MIT
+liburing	2.15-1	зависимость	libnvme, qt6-base	GPL-2.0-only WITH Linux-syscall-note OR MIT, LGPL-2.0-or-later, MIT
+libusb	1.0.30-1	зависимость	gnupg	LGPL-2.1-or-later
+libusbmuxd	2.1.1-2	зависимость	libimobiledevice	GPL-2.0-or-later AND LGPL-2.1-or-later
+libverto	0.3.2-6	зависимость	krb5	MIT
+libvorbis	1.3.7-4	зависимость	libcanberra, libsndfile	BSD-3-Clause
+libwacom	2.20.1-1	зависимость	libinput	MIT
+libwebp	1.6.0-2	зависимость	libtiff	BSD-3-Clause
+libwireplumber	0.5.19-1	зависимость	wireplumber	MIT
+libx11	1.8.14-1	зависимость	at-spi2-core, cairo, kcrash, kguiaddons, kwindowsystem, libepoxy, libxext, libxfixes, libxft, libxi, libxkbfile, libxrandr, libxrender, libxtst, libxxf86vm, mesa, pango, qt6-base, xorg-setxkbmap, xorg-xkbcomp, xorg-xprop	MIT AND X11
+libxau	1.0.12-1	зависимость	libxcb, xorg-xwayland	MIT-open-group
+libxcb	1.17.0-1	зависимость	cairo, kwin, kwindowsystem, libkscreen, libpulse, libx11, libxkbcommon-x11, mesa, qt6-base, xcb-util, xcb-util-cursor, xcb-util-image, xcb-util-keysyms, xcb-util-renderutil, xcb-util-wm	X11
+libxcrypt	4.5.2-1	зависимость	mkinitcpio-busybox, pam, shadow, systemd, util-linux	LGPL
+libxcvt	0.1.3-1	зависимость	kwin, xorg-xwayland	MIT, HPND-sell-variant
+libxdmcp	1.1.5-2	зависимость	libxcb	MIT-open-group
+libxext	1.3.7-1	зависимость	cairo, libglvnd, libxi, libxrandr, libxtst, libxxf86vm, mesa	LicenseRef-libxext
+libxfixes	6.0.2-1	зависимость	kwindowsystem, libxi	MIT, HPND-sell-variant
+libxfont2	2.0.10-1	зависимость	xorg-xwayland	BSD-2-Clause, BSD-4-Clause-UC, HPND-sell-variant, MIT-open-group, SMLNJ, X11
+libxft	2.3.9-1	зависимость	pango	HPND-sell-variant
+libxi	1.8.4-1	зависимость	at-spi2-core, libxtst	MIT-open-group, SMLNJ, MIT
+libxkbcommon	1.13.2-1	зависимость	kwin, libei, libxkbcommon-x11, qt6-base, qt6-wayland	MIT
+libxkbcommon-x11	1.13.2-1	зависимость	qt6-base	MIT
+libxkbfile	1.2.0-1	зависимость	xorg-setxkbmap, xorg-xkbcomp	LicenseRef-libxkbfile
+libxml2	2.15.4-1	зависимость	gettext, kio, libarchive, librsvg, libxkbcommon, libxslt, llvm-libs, shared-mime-info, wayland	MIT
+libxrandr	1.5.5-1	зависимость	xorg-setxkbmap	HPND-sell-variant
+libxrender	0.9.13-1	зависимость	cairo, libxft, libxrandr, pango	HPND-sell-variant
+libxshmfence	1.3.3-1	зависимость	mesa, xorg-xwayland	HPND-sell-variant
+libxslt	1.1.45-3	зависимость	kio	MIT
+libxtst	1.2.6-1	зависимость	at-spi2-core	MIT-open-group, HPND-sell-variant, X11, HPND-doc, HPND-doc-sell
+libxxf86vm	1.1.7-1	зависимость	mesa	X11-distribute-modifications-variant
+licenses	20240728-1	зависимость	base	LicenseRef-None
+linux	7.3.7.arch1-1	прямой	-	GPL-2.0-only
+linux-api-headers	7.3-1	зависимость	glibc, libbpf	GPL-2.0-only
+linux-firmware-radeon	20261124-1	прямой	-	LicenseRef-WHENCE, LicenseRef-radeon
+linux-firmware-whence	20261124-1	зависимость	linux-firmware-radeon	LicenseRef-WHENCE
+litehtml	0.10-2	зависимость	qt6-tools	BSD-3-Clause
+llvm-libs	23.1.5-1	зависимость	mesa	Apache-2.0 WITH LLVM-exception
+lm_sensors	1:3.6.2-1	зависимость	mesa	GPL-2.0-only OR LGPL-2.1-only
+lmdb	0.9.35-1	зависимость	krb5	custom:OpenLDAP
+lua	5.5.1-1	зависимость	libinput, wireplumber	MIT
+lz4	1:1.11.1-1	зависимость	libarchive, systemd, systemd-libs, zstd	GPL-2.0-or-later
+lzo	2.10-5	зависимость	cairo	GPL
+md4c	0.6.0-2	зависимость	qt6-base	MIT
+mdadm	4.6-2	зависимость	libblockdev-mdraid	GPL-2.0-or-later
+media-player-info	26-1	зависимость	solid	BSD-3-Clause
+mesa	1:26.3.1-3	зависимость	kwin, libglvnd, qt6-base, xorg-xwayland	MIT AND BSD-3-Clause AND SGI-B-2.0
+milou	6.8.4-1	зависимость	kwin	LGPL-2.0-or-later
+mkinitcpio	42.2-1	прямой	linux, mkinitcpio-archiso	GPL-2.0-only
+mkinitcpio-archiso	73-1	прямой	-	GPL-3.0-or-later
+mkinitcpio-busybox	1.36.1-1	зависимость	mkinitcpio	GPL
+mpfr	4.2.2-1	зависимость	gawk, libbytesize	GPL-3.0-or-later, LGPL-3.0-or-later
+mpg123	1.34.1-1	зависимость	lame, libsndfile	LGPL-2.1-only
+mtdev	1.1.7-1	зависимость	libinput, qt6-base	MIT
+ncurses	6.6-2	зависимость	bash, gettext, lame, libedit, parted, pinentry, pipewire, procps-ng, psmisc, readline, util-linux	MIT-open-group
+nettle	4.0-1	зависимость	gnutls, xorg-xwayland	LGPL-3.0-or-later OR GPL-2.0-or-later
+nftables	1:1.1.7-3	зависимость	iptables	GPL-2.0-only
+npth	1.8-1	зависимость	gnupg	LGPL-2.1-or-later
+nspr	4.41-1	зависимость	nss, volume_key	MPL-2.0
+nss	3.135-1	зависимость	libblockdev-crypto, qca-qt6, volume_key	MPL-2.0
+openssl	4.1.1-1	зависимость	coreutils, cryptsetup, curl, karchive, kmod, krb5, libarchive, libevent, libimobiledevice, libldap, libngtcp2, libnvme, libsasl, libssh2, pacman, qt6-base, systemd, tpm2-tss	Apache-2.0
+opus	1.6.1-1	зависимость	libsndfile	BSD-3-Clause
+p11-kit	0.26.6-1	зависимость	ca-certificates-utils, nss	BSD-3-Clause
+pacman	7.1.0.r9.g54d9411-4	зависимость	archlinux-keyring, base	GPL-2.0-or-later
+pacman-mirrorlist	20260610-1	зависимость	pacman	GPL-2.0-or-later
+pam	1.7.3-1	зависимость	greetd, kbd, kscreenlocker, libcap, polkit, shadow, systemd, util-linux	GPL-2.0-only
+pambase	20260616-1	зависимость	pam	GPL-3.0-or-later
+pango	1:1.59.0-1	зависимость	libdecor, librsvg	LGPL-2.0-or-later
+parted	3.8-1	зависимость	libblockdev-fs	GPL-3.0-or-later
+pciutils	3.15.0-1	зависимость	base	GPL-2.0-only
+pcre2	10.49-1	зависимость	glib2, grep, libbytesize, qt6-base, systemd	BSD-2-Clause, BSD-3-Clause WITH PCRE2-exception
+pinentry	1.3.3-1	зависимость	gnupg	GPL
+pipewire	1:1.6.12-1	зависимость	wireplumber	MIT, LGPL-2.1-or-later
+pipewire-session-manager	1:1.6.12-1	зависимость	kwin	CC0-1.0
+pixman	0.46.4-1	зависимость	cairo, xorg-xwayland	MIT
+plasma-activities	6.8.4-1	зависимость	kwin, libplasma	LGPL-2.0-or-later
+polkit	128-1	зависимость	iio-sensor-proxy, polkit-qt6, udisks2, upower	LGPL-2.0-or-later
+polkit-qt6	0.201.1-1	зависимость	kauth	BSD-3-Clause, GPL-2.0-or-later, LGPL-2.0-or-later
+popt	1.19-2	зависимость	cryptsetup	custom
+procps-ng	4.0.7-1	зависимость	base	GPL, LGPL
+protobuf	36.2-1	зависимость	protobuf-c	BSD-3-Clause
+protobuf-c	1.5.2-16	зависимость	libssc	BSD-2-Clause
+psmisc	23.7-2	зависимость	base	GPL
+qca-qt6	2.3.12-3	зависимость	kwallet	LGPL-2.1-or-later
+qt6-5compat	6.12.1-1	зависимость	kwin, libplasma, qca-qt6	GPL-3.0-only, LGPL-3.0-only, LicenseRef-Qt-Commercial, Qt-GPL-exception-1.0
+qt6-base	6.12.1-1	зависимость	attica, aurorae, breeze, breeze-icons, frameworkintegration, karchive, kauth, kbookmarks, kcmutils, kcodecs, kcolorscheme, kcompletion, kconfig, kconfigwidgets, kcoreaddons, kcrash, kdbusaddons, kdeclarative, kdecoration, kglobalaccel, kglobalacceld, kguiaddons, kholidays, ki18n, kiconthemes, kidletime, kio, kirigami, kitemmodels, kitemviews, kjobwidgets, knewstuff, knighttime, knotifications, kpackage, kquickcharts, krunner, kscreenlocker, kservice, ksvg, kwallet, kwayland, kwidgetsaddons, kwin, kwindowsystem, kxmlgui, layer-shell-qt, libkscreen, libplasma, libqaccessibilityclient-qt6, milou, plasma-activities, polkit-qt6, qca-qt6, qt6-5compat, qt6-declarative, qt6-positioning, qt6-shadertools, qt6-svg, qt6-tools, qt6-wayland, qtermwidget, solid, syndication	GPL-3.0-only, LGPL-3.0-only, LicenseRef-Qt-Commercial, Qt-GPL-exception-1.0
+qt6-declarative	6.12.1-1	зависимость	aurorae, breeze, kcmutils, kconfig, kdeclarative, kirigami, knewstuff, kquickcharts, kscreenlocker, kwin, libplasma, milou, qt6-wayland	GPL-3.0-only, LGPL-3.0-only, LicenseRef-Qt-Commercial, Qt-GPL-exception-1.0
+qt6-positioning	6.12.1-1	зависимость	knighttime	GPL-3.0-only, LGPL-3.0-only, LicenseRef-Qt-Commercial, Qt-GPL-exception-1.0
+qt6-shadertools	6.12.1-1	зависимость	qt6-5compat	GPL-3.0-only, LGPL-3.0-only, LicenseRef-Qt-Commercial, Qt-GPL-exception-1.0
+qt6-svg	6.12.1-1	зависимость	breeze, kiconthemes, kirigami, ksvg, kwin, qt6-wayland	GPL-3.0-only, LGPL-3.0-only, LicenseRef-Qt-Commercial, Qt-GPL-exception-1.0
+qt6-tools	6.12.1-1	зависимость	aurorae, kwin	GPL-3.0-only, LGPL-3.0-only, LicenseRef-Qt-Commercial, Qt-GPL-exception-1.0
+qt6-translations	6.12.1-1	зависимость	qt6-base	GPL-3.0-only, LGPL-3.0-only, LicenseRef-Qt-Commercial, Qt-GPL-exception-1.0
+qt6-wayland	6.12.1-1	прямой	-	GPL-3.0-only, LGPL-3.0-only, LicenseRef-Qt-Commercial, Qt-GPL-exception-1.0
+qterminal	2.5.0-1	прямой	-	GPL-2.0-or-later, BSD-3-Clause
+qtermwidget	2.5.0-1	зависимость	qterminal	LGPL-2.0-or-later, BSD-3-Clause
+readline	8.3.6-1	зависимость	bash, gdbm, gnupg, libimobiledevice, libxml2, lua, nftables, parted, pcre2, pipewire, sqlite, util-linux	GPL-3.0-or-later
+sed	4.10-2	зависимость	base, gzip, libmakepkg-dropins	GPL-3.0-or-later
+shadow	4.20.4.arch1-1	зависимость	base, util-linux	0BSD, BSD-3-Clause
+shared-mime-info	2.5.1-2	зависимость	gdk-pixbuf2, qt6-base	GPL-2.0-or-later
+solid	6.32.0-1	зависимость	kio	LGPL-2.0-only, LGPL-3.0-only
+sound-theme-freedesktop	0.8-6	зависимость	libcanberra	GPL-2.0-only, GPL-2.0-or-later, LGPL-2.0-or-later, CC-BY-SA-3.0, CC-BY-3.0, CC-BY-4.0
+spirv-tools	1:1.4.363.0-1	зависимость	mesa	Apache-2.0
+sqlite	3.55.0-1	зависимость	gnupg, nss, qt6-base, util-linux-libs	LicenseRef-Sqlite
+swaybg	1.2.2-1	прямой	-	MIT
+syndication	6.32.0-1	зависимость	knewstuff	LGPL-2.0-only, LGPL-3.0-only
+systemd	262.2-1	зависимость	base, greetd, mdadm, media-player-info, mkinitcpio, pacman, polkit, systemd-sysvcompat	LGPL-2.1-or-later, CC0-1.0, GPL-2.0-or-later, MIT-0
+systemd-libs	262.2-1	зависимость	at-spi2-core, avahi, dbus, dbus-broker, device-mapper, kcoreaddons, kwin, libatasmart, libblockdev, libei, libgudev, libinput, libpipewire, libpulse, libusb, pam, pciutils, polkit, procps-ng, qt6-base, solid, systemd, udisks2, util-linux, wireplumber	LGPL-2.1-or-later, CC0-1.0, GPL-2.0-or-later WITH Linux-syscall-note
+systemd-sysvcompat	262.2-1	зависимость	base	LGPL-2.1-or-later
+tar	1.35-5	зависимость	base, libtool	GPL-3.0-or-later
+tdb	1.4.15-2	зависимость	libcanberra	GPL-3.0-or-later
+tpm2-tss	4.2.2s-2	зависимость	gnupg, libsecret	BSD-2-Clause
+tslib	1.24-1	зависимость	qt6-base	LGPL-2.1-only
+tzdata	2026f-1	зависимость	glibc	LicenseRef-tz
+udisks2	2.12.0-1	зависимость	solid	GPL-2.0-or-later, LGPL-2.0-or-later
+upower	1.91.5-1	зависимость	solid	GPL-2.0-or-later
+util-linux	2.42.4-1	зависимость	base, mkinitcpio, systemd	BSD-2-Clause, BSD-3-Clause, BSD-4-Clause-UC, GPL-2.0-only, GPL-2.0-or-later, GPL-3.0-or-later, ISC, LGPL-2.1-or-later, LicenseRef-PublicDomain
+util-linux-libs	2.42.4-1	зависимость	cryptsetup, e2fsprogs, glib2, kcoreaddons, kio, libblockdev-crypto, libblockdev-fs, libblockdev-part, libblockdev-swap, libsm, parted, solid, tpm2-tss, udisks2, util-linux, volume_key	BSD-2-Clause, BSD-3-Clause, BSD-4-Clause-UC, GPL-2.0-only, GPL-2.0-or-later, GPL-3.0-or-later, ISC, LGPL-2.1-or-later, LicenseRef-PublicDomain
+volume_key	0.3.12-12	зависимость	libblockdev-crypto	GPL2
+vulkan-icd-loader	1.4.363.0-1	зависимость	kwin	Apache-2.0
+wayland	1.26.0-1	зависимость	kguiaddons, kwayland, kwin, kwindowsystem, layer-shell-qt, libdecor, libkscreen, libplasma, mesa, qt6-base, qt6-wayland, swaybg, xorg-xwayland	MIT
+wireplumber	0.5.19-1	зависимость	pipewire-session-manager	MIT
+xcb-proto	1.17.0-4	зависимость	libxcb	X11-distribute-modifications-variant
+xcb-util	0.4.1-2	зависимость	xcb-util-image	X11-distribute-modifications-variant
+xcb-util-cursor	0.1.6-1	зависимость	qt6-base	MIT
+xcb-util-image	0.4.1-3	зависимость	qt6-base, xcb-util-cursor	X11-distribute-modifications-variant
+xcb-util-keysyms	0.4.1-5	зависимость	kwin, kwindowsystem, qt6-base	X11-distribute-modifications-variant
+xcb-util-renderutil	0.3.10-2	зависимость	qt6-base, xcb-util-cursor	X11-distribute-modifications-variant, HPND-sell-variant
+xcb-util-wm	0.4.2-2	зависимость	kwin, qt6-base	X11-distribute-modifications-variant
+xdg-utils	1.2.1-2	зависимость	qt6-base	MIT
+xkeyboard-config	2.49-1	зависимость	libxkbcommon, xorg-server-common	LicenseRef-xkeyboard-config
+xorg-fonts-encodings	1.1.0-2	зависимость	libfontenc	LicenseRef-xorg-fonts-encodings
+xorg-server-common	21.1.26-1	зависимость	xorg-xwayland	LicenseRef-Adobe-Display-PostScript, BSD-3-Clause, LicenseRef-DEC-3-Clause, HPND, LicenseRef-HPND-sell-MIT-disclaimer-xserver, HPND-sell-variant, ICU, ISC, MIT, MIT-open-group, NTP, SGI-B-2.0, SMLNJ, X11, X11-distribute-modifications-variant
+xorg-setxkbmap	1.3.5-1	зависимость	xorg-server-common	HPND
+xorg-xkbcomp	1.5.0-1	зависимость	xorg-server-common	LicenseRef-xkbcomp
+xorg-xprop	1.2.8-1	зависимость	at-spi2-core	MIT-open-group
+xorg-xwayland	24.1.15-1	прямой	-	LicenseRef-Adobe-Display-PostScript, BSD-3-Clause, LicenseRef-DEC-3-Clause, HPND, LicenseRef-HPND-sell-MIT-disclaimer-xserver, HPND-sell-variant, ICU, ISC, MIT, MIT-open-group, NTP, SGI-B-2.0, SMLNJ, X11, X11-distribute-modifications-variant
+xorgproto	2026.1-1	зависимость	libice, libsm, libx11, libxau, libxdmcp, libxext, libxfixes, libxfont2, libxft, libxi, libxkbfile, libxrender, libxtst, libxxf86vm	BSD-2-Clause, HPND, HPND-sell-variant, ICU, MIT, MIT-open-group, SGI-B-2.0, SMLNJ, X11, X11-distribute-modifications-variant
+xz	5.8.5-1	зависимость	base, file, karchive, kmod, libarchive, libelf, libtiff, libunwind, systemd, systemd-libs, zstd	GPL-2.0-or-later AND 0BSD AND LicenseRef-Public-Domain AND LGPL-2.1-or-later
+zlib	1:1.4-1	зависимость	binutils, cairo, curl, file, freetype2, glib2, gnupg, gnutls, harfbuzz, karchive, kmod, libarchive, libbpf, libcups, libelf, libfontenc, libpciaccess, libpng, libssh2, libtiff, libunwind, libxfont2, libxml2, llvm-libs, mesa, openssl, pcre2, protobuf, qt6-base, qt6-svg, sqlite, util-linux, zstd	Zlib
+zstd	1.6.0-1	зависимость	binutils, curl, file, gnutls, karchive, kmod, libarchive, libelf, libtiff, llvm-libs, mesa, mkinitcpio, openssl, qt6-base, qt6-tools, systemd-libs	BSD-3-Clause, GPL-2.0-only
