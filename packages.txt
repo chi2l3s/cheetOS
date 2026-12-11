@@ -3,14 +3,18 @@
 
 # Прямые пакеты Live-образа. Этот список соответствует iso/profile/packages.x86_64.
 # Транзитивные пакеты и службы описаны в docs/spec/S1-03-live-audit.md.
+alsa-utils            # speaker-test для проверки воспроизведения звука в Live.
 amd-ucode             # Обновления микрокода для AMD при загрузке ядра.
 base                  # Базовое окружение Arch Linux, systemd и консольные утилиты.
+brightnessctl         # Чтение и изменение яркости подсветки без службы рабочего стола.
 greetd                # Запуск начальной Live-сессии через PAM и logind на VT1.
+iwd                   # Подключение Wi-Fi через iwctl и получение IP в Live.
 kwin                  # DRM/Wayland, управление окнами и вводом без Plasma Shell.
 linux                 # Ядро Live-системы и драйверы устройств.
 linux-firmware-radeon # Прошивки для драйвера radeon, обнаруженного на обоих GPU ноутбука.
 mkinitcpio            # Генератор initramfs, необходимый профилю archiso.
 mkinitcpio-archiso    # Поиск ISO и подключение корневой среды Live при загрузке.
+pipewire-alsa         # Направляет тест ALSA в PipeWire и подтягивает поддержку устройств ALSA.
 qt6-wayland           # Платформа Qt для нативных Wayland-окон.
 swaybg                # Однотонный фон на слое Wayland без Plasma Shell.
 xorg-xwayland         # Запуск X11-клиентов внутри Wayland-сессии.
